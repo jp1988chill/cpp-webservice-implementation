@@ -22,8 +22,9 @@ No se debe cerrar mientras se realiza el unit test.
 Se debe abrir un terminal, luego navegar hasta el directorio del repositorio actual, y ejecutar:
 >make testearAmbiente
 
-Postman se encargará de realizar el unittest con la secuencia Collatz. Si existe un error en el unit test, Makefile generará error en el terminal.
-De lo contrario, se verá un mensaje de "Éxito! UnitTest fué ejecutado exitósamente en WebService Collatz!".
+CURL se encargará de realizar el unittest con la secuencia Collatz. Si existe un error en el unit test, Makefile retornará error en el el UnitTest.
+De lo contrario, se verá un mensaje con el resultado del servicio. Además, en el directorio en donde se clona el proyecto, se generará el Log correspondiente
+al momento de ejecutar un WebService.
 
 
 Fin de la prueba.
