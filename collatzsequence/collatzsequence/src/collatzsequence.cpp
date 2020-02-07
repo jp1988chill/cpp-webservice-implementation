@@ -2,6 +2,28 @@
 // For more information, please visit: https://github.com/loentar/ngrest
 
 #include "collatzsequence.h"
+#include <list>
+
+std::list<collatzStruct> collatzsequence::getCollatz(int n) {
+	std::list<collatzStruct> listCollatz;	
+	// Continuar si no es 1 
+	while (n != 1) 
+	{ 	
+    		// Si n es impar, se redondea a par. 
+    		if (n & 1){ 
+        		n = 3*n + 1; 
+  		}
+    		// Si n es par, se reduce en la mitad.
+    		else{
+			n = n/2; 
+		}
+		collatzStruct item;
+		item.itemCollatz = n;
+		listCollatz.push_back(item);
+	}
+	
+	return listCollatz;
+}
 
 std::string collatzsequence::echo(const std::string& text)
 {

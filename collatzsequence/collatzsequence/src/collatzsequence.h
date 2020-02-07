@@ -5,6 +5,12 @@
 #define COLLATZSEQUENCE_H
 
 #include <ngrest/common/Service.h>
+#include <list>
+struct collatzStruct{
+	int itemCollatz;
+};
+
+
 
 //! Dummy description for the service
 /*! Some detailed description of the service */
@@ -27,6 +33,12 @@ public:
     // *method: GET
     //
     std::string echo(const std::string& text);
+
+    // '*method' metacomment sets HTTP method for the operation. GET is default method.
+    // *method: GET
+    //
+    std::list<collatzStruct> getCollatz(int n);
+
 };
 
 
