@@ -1,29 +1,34 @@
 # README #
 
-This README would normally document whatever steps are necessary to get your application up and running.
+Software de evaluaciòn de M. M. Asesorias, escrito por Juan Pablo Neira Valenzuela.
 
-### What is this repository for? ###
 
-* Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
+El ambiente de pruebas es para Ubuntu 18.04 x64 bits
 
-### How do I get set up? ###
+Instrucciones:
 
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
+A continuación se adjunta un Makefile con los comandos que se deben ejecutar para generar el ambiente.
 
-### Contribution guidelines ###
+#Terminal 1:
+Se debe abrir un terminal, luego navegar hasta el directorio del repositorio actual, y ejecutar:
 
-* Writing tests
-* Code review
-* Other guidelines
+>make generarAmbiente
+>make iniciarWebservice
 
-### Who do I talk to? ###
+Este terminal se encuentra ejecutando el Webservice. Se debe abrir un segundo terminal para realizar el unit test del webservice.
+No se debe cerrar mientras se realiza el unit test.
 
-* Repo owner or admin
-* Other community or team contact
+#Terminal 2:
+Se debe abrir un terminal, luego navegar hasta el directorio del repositorio actual, y ejecutar:
+>make testearAmbiente
+
+Postman se encargará de realizar el unittest con la secuencia Collatz. Si existe un error en el unit test, Makefile generará error en el terminal.
+De lo contrario, se verá un mensaje de "Éxito! UnitTest fué ejecutado exitósamente en WebService Collatz!".
+
+
+Fin de la prueba.
+
+
+Saludos Cordiales
+Juan Pablo Neira Valenzuela
+Desarrollador C++
