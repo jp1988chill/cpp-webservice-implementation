@@ -4,6 +4,7 @@
 #include "collatzsequence.h"
 #include <list>
 
+//Implementación
 std::list<collatzStruct> collatzsequence::getCollatz(int n) {
 	std::list<collatzStruct> listCollatz;	
 	// Continuar si no es 1 
@@ -24,6 +25,33 @@ std::list<collatzStruct> collatzsequence::getCollatz(int n) {
 	
 	return listCollatz;
 }
+
+//Unit Test
+std::string collatzsequence::UnitTestSequenciaCollatz(){
+	int iteracionesCollatz = 43;	
+	
+	try{	
+		std::list<collatzStruct> listaCollatz = getCollatz(iteracionesCollatz);
+
+		int RandNum = 0 + (std::rand() % 10);
+
+		auto en = listaCollatz.begin();
+		
+
+		std::string res = "WebService Funciona Correctamente. Combinaciones encontradas: ";
+		
+		for(int i = 0; i < (int)listaCollatz.size(); i++){
+			advance(en, i);	
+			std::string s2(std::to_string(en->itemCollatz));		
+			res +=  "["+s2+"]-";	
+		}
+		return res;	
+	}
+	catch(std::exception& e){	
+		return "Error al ejecutar WebService!!";
+	}
+}
+
 
 std::string collatzsequence::echo(const std::string& text)
 {

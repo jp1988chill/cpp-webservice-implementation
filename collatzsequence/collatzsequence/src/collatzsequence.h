@@ -26,8 +26,8 @@ public:
     //
     // '*location' metacomment sets path to operation relative to service operation.
     // Default value is operation name.
-    // This will bind "echo" method to resource path: http://host:port/collatzsequence/{text}
-    // *location: /{text}
+    // This will bind "echo" method to resource path: http://host:port/collatzsequence/echo
+    // *location: /echo
     //
     // '*method' metacomment sets HTTP method for the operation. GET is default method.
     // *method: GET
@@ -36,9 +36,13 @@ public:
 
     // '*method' metacomment sets HTTP method for the operation. GET is default method.
     // *method: GET
-    //
+    // *location: /getCollatz
     std::list<collatzStruct> getCollatz(int n);
-
+	
+    // '*method' metacomment sets HTTP method for the operation. GET is default method.
+    // *method: GET
+    // *location: /UnitTestSequenciaCollatz
+    std::string UnitTestSequenciaCollatz();
 };
 
 

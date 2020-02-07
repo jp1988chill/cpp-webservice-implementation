@@ -11,10 +11,13 @@ crearWebservice:
 generarAmbiente:
 	-@echo "Instalando ngrest: Componente de WebServices C++"	
 	wget -qO- http://bit.ly/ngrest | bash
-	sudo	snap install postman
+	sudo apt install curl
+
 
 testearAmbiente:
-	-@echo "Unit Test con Postman, de WebServices C++..."	
+	-@echo "Unit Test con Postman, de WebServices C++..."
+	curl -H 'Content-type: application/json'	-X GET --data '{"n":"43"}' \
+	http://localhost:9098/collatzsequence/UnitTestSequenciaCollatz	
 	
 help:
 	-@echo "MAKE generarAmbiente: Genera el ambiente necesario para ejecutar los webservices."
