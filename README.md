@@ -1,9 +1,6 @@
 # README #
 
-Software de evaluaciòn de M. M. Asesorias, escrito por Juan Pablo Neira Valenzuela.
-
-
-El ambiente de pruebas es para Ubuntu 18.04 x64 bits
+Implementación de Web Service C++ con sequencia collatz, para Ubuntu 18.04 x64 bits. Incluye tests unitarios.
 
 Instrucciones:
 
@@ -27,9 +24,6 @@ De lo contrario, se verá un mensaje con el resultado del servicio. Además, en 
 al momento de ejecutar un WebService.
 
 
-Fin de la prueba.
-
-
 Saludos Cordiales
 Juan Pablo Neira Valenzuela
-Desarrollador C++
+Software Developer
